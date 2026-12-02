@@ -9,15 +9,15 @@ Explainable AI for Kidney Disease Diagnosis aims to support the early identifica
 
 The system analyses patient health-related features and predicts five categories:
 
-★ Healthy Kidney
+* Healthy Kidney
 
-★ Mild CKD (Stage 1–2)
+* Mild CKD (Stage 1–2)
 
-★ Moderate CKD (Stage 3)
+* Moderate CKD (Stage 3)
 
-★ Severe CKD (Stage 4)
+* Severe CKD (Stage 4)
 
-★ Kidney Failure (Stage 5)
+* Kidney Failure (Stage 5)
 
 The project implements five machine learning models: Logistic Regression, Random Forest, Support Vector Machine (SVM), XGBoost, and Explainable Boosting Machine (EBM).
 
