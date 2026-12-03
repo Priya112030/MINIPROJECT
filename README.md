@@ -27,21 +27,21 @@ The main objective is to improve model transparency, interpretability, and trust
 
 # Features
 
-★ **Multi-Class Classification:** Classifies kidney health into five categories, from Healthy Kidney to Kidney Failure.
+* **Multi-Class Classification:** Classifies kidney health into five categories, from Healthy Kidney to Kidney Failure.
 
-★ **Multiple Machine Learning Models:** Implements Logistic Regression, Random Forest, SVM (RBF), XGBoost, and Explainable Boosting Machine.
+* **Multiple Machine Learning Models:** Implements Logistic Regression, Random Forest, SVM (RBF), XGBoost, and Explainable Boosting Machine.
 
-★ **SHAP Explainability:** Identifies important features contributing to model predictions.
+* **SHAP Explainability:** Identifies important features contributing to model predictions.
 
-★ **LIME Explainability:** Provides explanations for individual predictions.
+* **LIME Explainability:** Provides explanations for individual predictions.
 
-★ **Feature Importance Analysis:** Uses permutation importance to identify influential input features.
+* **Feature Importance Analysis:** Uses permutation importance to identify influential input features.
 
-★ **Model Performance Evaluation:** Compares models using accuracy, precision, recall, F1-score, confusion matrix, and ROC-AUC where applicable.
+* **Model Performance Evaluation:** Compares models using accuracy, precision, recall, F1-score, confusion matrix, and ROC-AUC where applicable.
 
-★ **Prediction Probability:** Displays the predicted class and its associated probability.
+* **Prediction Probability:** Displays the predicted class and its associated probability.
 
-★ **Data Preprocessing:** Handles missing values, categorical encoding, and numerical feature scaling.
+* **Data Preprocessing:** Handles missing values, categorical encoding, and numerical feature scaling.
 
 # Requirements
 
@@ -135,17 +135,17 @@ The Logistic Regression model achieved approximately 98% accuracy, followed by E
 
 ### Key Results and Impact
 
-★ **Effective Disease Classification:** Classifies kidney health into five categories: Healthy Kidney, Mild CKD, Moderate CKD, Severe CKD, and Kidney Failure.
+* **Effective Disease Classification:** Classifies kidney health into five categories: Healthy Kidney, Mild CKD, Moderate CKD, Severe CKD, and Kidney Failure.
 
-★ **Model Performance Evaluation:** Compares five machine learning algorithms using accuracy, precision, recall, F1-score, and confusion matrix.
+* **Model Performance Evaluation:** Compares five machine learning algorithms using accuracy, precision, recall, F1-score, and confusion matrix.
 
-★ **Improved Interpretability:** Uses SHAP and LIME to explain model predictions and make the decision-making process more understandable.
+* **Improved Interpretability:** Uses SHAP and LIME to explain model predictions and make the decision-making process more understandable.
 
-★ **Important Feature Identification:** Identifies influential medical parameters affecting kidney disease predictions through feature importance analysis.
+* **Important Feature Identification:** Identifies influential medical parameters affecting kidney disease predictions through feature importance analysis.
 
-★ **Transparent Predictions:** Provides individual prediction explanations and prediction probabilities, helping users understand how the model reaches its decisions.
+* **Transparent Predictions:** Provides individual prediction explanations and prediction probabilities, helping users understand how the model reaches its decisions.
 
-★ **Healthcare Research Contribution:** Demonstrates the potential of Explainable AI in developing more transparent and interpretable machine learning systems for kidney disease classification.
+* **Healthcare Research Contribution:** Demonstrates the potential of Explainable AI in developing more transparent and interpretable machine learning systems for kidney disease classification.
 
 # Articles Published / References
 1. S. M. Lundberg and S.-I. Lee, "A unified approach to interpreting model predictions," in Advances in Neural Information Processing Systems (NeurIPS), vol. 30, 2017.
